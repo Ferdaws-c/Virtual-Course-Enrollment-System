@@ -1,24 +1,68 @@
-It is a console-based application designed to demonstrate mastery of Object-Oriented Programming (OOP) principles—specifically inheritance, polymorphism, and encapsulation.
+🎓 Virtual Course Enrollment System
+3rd Semester OOP Project | Istanbul Kultur University
 
-Project Core Purpose
-The application acts as a marketplace and management tool for students. It allows them to browse different categories of courses, manage a shopping cart with simulated financial transactions, and maintain a permanent record of their enrolled classes and ratings.
+A comprehensive C++ console application designed to demonstrate the core pillars of Object-Oriented Programming (OOP). This system simulates a digital marketplace where students can browse, purchase, and rate various professional courses.
 
-Key Functional Requirements
-Hierarchical Course Structure: A base class (OnlineCourse) defines the standard properties (price, duration, etc.), while specialized subclasses handle specific niches like Software, Languages, and Professional Development.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-The "Student" & "Cart" Workflow:
 
-Selection: Students can add up to three unique courses to a cart.
+🏗️ Core OOP Concepts Applied
+This project serves as a practical implementation of:
 
-Validation: The system must check for duplicates and capacity limits.
+Encapsulation: Using private data members within the Student and Course classes with controlled access via Getters and Setters.
 
-Calculation: A standalone function calculates discounts before the final checkout.
+Inheritance: A hierarchical structure where a base OnlineCourse class provides shared attributes to specialized subclasses like SoftwareCourse, LanguageCourse, and ProfessionalDevCourse.
 
-Persistence: Once a payment is simulated, the courses move from the "Cart" to the "Student's Enrolled List."
+Polymorphism: Utilizing Pure Virtual Functions to create an abstract base class, ensuring that each specific course type implements its own unique logic.
 
-Feedback Loop: Students can interact with their purchased courses by providing a rating (1-5), which dynamically updates the course's overall average rating.
+Data Persistence: Simulated financial transactions and permanent enrollment records for student profiles.
 
-Interactive Interface: A continuous loop (menu) that allows the user to navigate between viewing courses, managing their cart, and checking their student profile without the program closing prematurely.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Technical Goals
-The primary goal of this project is to implement Pure Virtual Functions (making the base class abstract) and to ensure Data Hiding (private members in the Student class), forcing the developer to use proper "Getters" and "Setters" to handle sensitive information.
+🚀 Key Features
+Hierarchical Course Catalog: Browse courses categorized by niche with specific attributes for each.
+
+Smart Shopping Cart: * Add up to 3 unique courses.
+
+Automatic duplicate detection and capacity validation.
+
+Standalone discount calculation engine.
+
+Student Profile Management: * Simulated payment gateway.
+
+"Enrolled" list maintenance after checkout.
+
+Dynamic Feedback System: Students can rate courses (1-5 stars), which dynamically updates the course's average rating in real-time.
+
+Interactive Menu: A persistent loop interface for seamless navigation.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+📊 System Architecture
+The project structure is centered around the relationship between the Student, their Cart, and the Course hierarchy.
+
+https://docs.google.com/spreadsheets/d/1Cj0quNb6Vy4_HBKs25gg1vTaFGmHV-JNb3-6n6ruo8g/edit?usp=sharing
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+🛠️ Technical Specifications
+Language: C++
+
+Environment: Visual Studio 2022
+
+Key Techniques: Virtual Destructors, Pointers to Base Classes (Dynamic Binding), and Array/Vector Management.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+📷 Gallery
+Since this is a console application, the logic is best visualized through the class structure and execution flow.
+
+<img width="2373" height="1681" alt="2300001530_OOP_Project_ClassDiagram" src="https://github.com/user-attachments/assets/b65e213a-23d1-47e1-a910-e449c5047f32" />
+
+
+👨‍💻 Developer
+Ferdaws Computer Engineering Student
+
+Student ID: 2300001530
+
+Istanbul Kultur University
